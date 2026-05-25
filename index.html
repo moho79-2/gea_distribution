@@ -38,7 +38,7 @@ Beispiel 2
 
 <h1>Gemeinschaftliche Erzeugungsanlage - Simulation der statischen und dynamischen Aufteilung</h1>
 
-<p>Vergleich zwischen statischer und dynamischer Aufteilung anhand von simulierten Daten. Zum Aktualisieren der Werte Knopf
+<p>Vergleich zwischen statischer und dynamischer Aufteilung anhand von simulierten Daten. Die Daten zeigen den Verbrauch von einer Viertelstunde und werden zufällig generiert.<br> Zum Aktualisieren der Werte Knopf
     <a href="#" onclick="document.getElementById('button1').click(); return false;">
         Beispiel 1
     </a>
@@ -111,8 +111,8 @@ const verbraucherNamen = [
     "Verbraucher J",
     "Verbraucher K",
     "Verbraucher L",
-    "Verbraucher M",
-    "Verbraucher N",
+    "Strom Garage",
+    "Strom Stiegenhaus",
     "Lift",
     "Heizung"
 ];
@@ -146,6 +146,8 @@ function simulation(
         console.log(verbraucher[name]);
     }
     verbraucher["Lift"] = 0;
+    verbraucher["Strom Garage"] = 0;
+    verbraucher["Strom Stiegenhaus"] = 0;
 
     const schluessel_statisch = 1 / verbraucherNamen.length;
     const zuteilung_statisch = gesamterzeugung * schluessel_statisch;
