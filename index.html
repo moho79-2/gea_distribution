@@ -204,10 +204,11 @@ function simulation(
 
         let verkauf =
             einspeisungStatisch * schluessel[name] * verguetung;
+        console.log("Verkauf statisch " + name + " " + verkauf);
 
         gewinn_statisch[name] += verkauf;
         gewinn_statisch[name] = Math.round(gewinn_statisch[name]);
-        console.log(gewinn_statisch[name])
+        console.log("Gewinn statisch " + name + " " + gewinn_statisch[name]);
 
 
     }
