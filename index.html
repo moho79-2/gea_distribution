@@ -188,8 +188,7 @@ function simulation(
                 verbraucher[name]
             );
 
-        statisch[name] =
-            runden(zuteilung);
+        statisch[name] = runden(zuteilung);
 
         gewinn_statisch[name] = zuteilung * ersparnis;
 
@@ -208,6 +207,8 @@ function simulation(
 
         gewinn_statisch[name] += verkauf;
         gewinn_statisch[name] = Math.round(gewinn_statisch[name]);
+        console.log(gewinn_statisch[name])
+
 
     }
 
